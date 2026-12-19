@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Practical guidance and verified resources for Texas veterans and their families.">
+<title>Texas Veterans Resource Hub</title>
+<style>
+:root{--navy:#12253b;--deep:#0a1727;--gold:#efbf67;--paper:#f8f6ef;--ink:#182a3d;--muted:#526173;--line:#d9dfdf;--red:#6e2428}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}a{color:#214b72}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8f4b0c;outline-offset:4px}.wrap,main{width:min(1120px,100% - 2rem);margin:auto}.skip{position:absolute;left:.5rem;top:-5rem;background:white;padding:.6rem;z-index:100}.skip:focus{top:.5rem}header{background:var(--deep);color:white;border-bottom:1px solid #3d4b59}header .wrap,nav,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem}header .wrap{justify-content:space-between;padding:.85rem 0}.brand{color:white;font-weight:760;text-decoration:none}.star{color:var(--gold);margin-right:.45rem}nav a{color:white;padding:.45rem .6rem;border-radius:.35rem;text-underline-offset:4px}nav a[aria-current=page]{background:#354d66}.urgent-link{background:#80343a}.hero{color:white;background:radial-gradient(ellipse at 100% 10%,#2b4862 0%,transparent 66%),var(--navy);border-bottom:4px solid var(--gold)}.hero .wrap{padding:clamp(2.1rem,6vw,4.75rem) 0}.hero h1{max-width:850px;font:700 clamp(2.45rem,6vw,5rem)/1 Georgia,serif;letter-spacing:-.045em;margin:.35rem 0 1rem}.hero p{max-width:650px;color:#edf1f6;font-size:1.12rem}.kicker{color:var(--gold);font-weight:730}.button,button{display:inline-flex;justify-content:center;align-items:center;min-height:46px;border:1px solid #9facba;border-radius:9px;background:#fff;color:var(--ink);font:inherit;font-weight:690;padding:.55rem .85rem;text-decoration:none;cursor:pointer}.button.primary{background:var(--gold);border-color:var(--gold);color:var(--deep)}.button:hover,button:hover{box-shadow:0 0 0 3px #b0904940}main{padding:1.6rem 0 3rem}h1,h2,h3{line-height:1.18}h1{font-size:clamp(2rem,4.8vw,3.4rem);margin:.2rem 0 .8rem}h2{font-size:clamp(1.45rem,3vw,2rem)}h3{margin:.3rem 0 .5rem;font-size:1.15rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:1rem}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem}.card{display:flex;flex-direction:column}.card .actions{margin-top:auto}.section-link{font-size:1.08rem;font-weight:750}.card p{margin:.45rem 0 1rem}.minor{color:var(--muted);font-size:.93rem}.filters{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:.8rem;margin:1rem 0}.filters label{font-weight:700}input,select{display:block;width:100%;margin:.25rem 0;min-height:46px;border:1px solid #8c9eab;border-radius:.45rem;background:white;padding:.45rem;font:inherit;color:var(--ink)}.guide{max-width:790px}.guide ol{padding-left:1.5rem}.guide li{margin:.9rem 0}.guide-links{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.guide-links a{min-height:44px}.alert{background:#f9e8e6;border-left:5px solid var(--red);border-radius:8px;padding:1rem}.next{background:#fcf0d8;border-left:5px solid #aa741f}.empty{padding:1rem;border:1px dashed #81919f;border-radius:.5rem}footer{background:#e9edf0;padding:1.25rem 0;color:#354654}.active{background:var(--navy);color:white}.card .actions a{font-size:.92rem}@media(max-width:680px){.filters{grid-template-columns:1fr}.hero .actions>*{flex:1 1 100%}header .wrap{align-items:start}nav{gap:.2rem}nav a{padding:.4rem .48rem}}
+
+:root{--navy:#142f53;--deep:#0a1d35;--gold:#f3cf82;--paper:#fbf9f3;--ink:#142b45;--muted:#48576d;--line:#d5dce7;--red:#972c3e}
+header{border-bottom:3px solid #ad394a}
+.star{color:#fff}
+.urgent-link{background:#982f41}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 88% 30%,#2d517a,transparent 65%),var(--navy);border-bottom:5px solid #b13b4d}
+.hero::before{content:"";position:absolute;z-index:-1;inset:0 0 0 43%;background:repeating-linear-gradient(-14deg,transparent 0 29px,#cb536112 29px 57px,#ffffff09 57px 85px);mask-image:linear-gradient(90deg,transparent,#000)}
+.flag-stars{position:absolute;z-index:-1;right:clamp(1rem,6vw,6rem);top:clamp(1rem,4vw,3rem);color:#fff2dc26;font-size:clamp(2.4rem,8vw,8rem);line-height:1;letter-spacing:.09em}
+.hero .kicker{color:#ffe1a3}
+.button.primary{background:#a82f43;border-color:#cc6575;color:white}
+.card{border-top:3px solid #b9c9da}
+.section-link{color:#213e65}
+.section-link:hover{border-top-color:#a82f43;background:#fffdfa}
+.next{background:#fff4dc;border-left-color:#a77522}
+footer{background:#e7edf6;border-top:3px solid #9d3143}
+</style>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a href="#home" class="brand"><span class="star" aria-hidden="true">★</span>Texas Veterans Resource Hub</a><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#guide">Start Here</a><a href="#resources">Resources</a><a href="#urgent" class="urgent-link">Get Help Now</a></nav></div></header>
+<div id="hero"></div>
+<main id="main" tabindex="-1"></main>
+<footer><div class="wrap">Texas Veterans Resource Hub · Independent guide to official agencies and community programs.</div></footer>
+<script>
+const areas={all:'All regions',east:'East Texas',dfw:'Dallas–Fort Worth',austin:'Austin area',sa:'San Antonio area',state:'Statewide & national'};
+const topics={housing:'Housing & basic needs',benefits:'Benefits, claims & records',health:'Healthcare & counseling',jobs:'Jobs & training',school:'Education',legal:'Legal help & reentry',family:'Family, caregivers & survivors',women:'Women veterans',transport:'Transportation & local support'};
+const resources=[
+['state','housing','VA Homeless Veterans Call Center','If you are homeless or at risk of losing housing, ask to be connected with local VA services.','https://department.va.gov/homeless/nationalcallcenter/','877-424-3838'],
+['state','housing','2-1-1 Texas','Find local food, shelter, utility assistance and other community support.','https://www.211texas.org/','211'],
+['state','benefits','VA Disability Compensation','Check eligibility, learn what evidence may help your claim, and find the application.','https://www.va.gov/disability/'],
+['state','benefits','National Archives Military Service Records','Request a DD214 or other service records if you need proof of service.','https://www.archives.gov/personnel-records-center/dd-214'],
+['state','health','Apply for VA Health Care','Review the VA’s enrollment process and submit an application if eligible.','https://www.va.gov/forms/10-10ez/apply-va-healthcare/'],
+['state','health','Find a VA Facility','Look up clinics, hospitals, and Vet Centers near your city or ZIP code.','https://www.va.gov/find-locations/'],
+['state','jobs','VA Veteran Readiness and Employment','Explore career counseling, training and job support for eligible veterans with service-connected disabilities.','https://www.va.gov/careers-employment/vocational-rehabilitation/'],
+['state','jobs','Texas Veterans Commission Employment Services','Find job search and employment support through the Texas Veterans Commission.','https://texvet.org/resources/texas-veterans-commission-tvc-employment-services'],
+['state','school','VA GI Bill Benefits','Explore education and training benefits and compare schools or programs.','https://www.va.gov/education/about-gi-bill-benefits/'],
+['state','school','Texas Veterans Commission','Find the state’s education resources, including the Hazlewood Act, and check eligibility with the commission.','https://tvc.texas.gov/'],
+['state','legal','Texas Lawyers for Texas Veterans','Find veteran legal clinics and legal aid resources. Eligibility depends on the program.','https://www.texasbar.com/Content/NavigationMenu/AboutUs/StateBarPresident/TexasLawyersforTexasVeterans/Legal_Resources_for_.htm'],
+['state','legal','VA Veterans Justice Outreach','Find a VA outreach specialist for help accessing services while justice-involved or returning to the community.','https://department.va.gov/homeless/veterans-justice-programs/veterans-justice-outreach/'],
+['state','family','VA Caregiver Support','Ask about caregiver programs, training, and how to reach your local caregiver support team.','https://www.caregiver.va.gov/CAREGIVER/Caregiver_Support_Line.asp','855-260-3274'],
+['state','family','VA Survivor Support and Benefits','Check benefit options for eligible survivors, including financial, healthcare, and burial support.','https://www.va.gov/family-and-caregiver-benefits/survivors/'],
+['state','women','Women Veterans Call Center','Find out how to connect with VA services for women veterans.','https://www.womenshealth.va.gov/wvcc.asp'],
+['state','transport','TexVet Resource Directory','Look up community organizations and services for Texas veterans and their families.','https://texvet.org/'],
+['east','benefits','Smith County Veteran Services','Ask for help preparing a benefits claim, gathering records, or understanding a VA decision.','https://www.smith-county.com/199/Veteran-Services','903-590-2952'],
+['east','health','Tyler Centennial VA Clinic','Find primary and specialty care information and review transportation options before a visit.','https://www.va.gov/north-texas-health-care/locations/tyler-centennial-va-clinic/'],
+['east','transport','CampV Resource Center, Tyler','Talk with a veteran advocate about transportation, employment, housing and services across East Texas.','https://www.campvtyler.org/how-we-help/resource-center/overview/','903-566-1010'],
+['east','jobs','CampV Employment Assistance','Connect with employment support and East Texas workforce resources.','https://www.campvtyler.org/how-we-help/resource-center/employment/','903-566-1010'],
+['dfw','benefits','Dallas County Veteran Services','Get help applying for state and federal benefits or preparing a claim.','https://dallascounty.org/departments/veteran-services/'],
+['dfw','benefits','Tarrant County Veteran Services','Ask about VA and Texas benefits, eligibility and application procedures.','https://www.tarrantcountytx.gov/en/veteran-services/about-us.html'],
+['dfw','health','Dallas VA Medical Center','Find primary care, specialty care, and mental health services.','https://www.va.gov/north-texas-health-care/locations/dallas-va-medical-center/'],
+['dfw','health','Fort Worth VA Clinic','Find local VA outpatient care and check location details before visiting.','https://www.va.gov/north-texas-health-care/locations/fort-worth-va-clinic/'],
+['austin','benefits','Travis County Veterans Services','Contact VA-accredited staff for help with benefits and claims.','https://www.traviscountytx.gov/veterans-services'],
+['austin','health','Austin VA Clinic','Look up clinical services, directions and visit information.','https://www.va.gov/central-texas-health-care/locations/austin-va-clinic/','512-823-4000'],
+['austin','health','Austin Vet Center','Ask about confidential counseling for eligible veterans, service members and families.','https://www.va.gov/austin-vet-center/'],
+['sa','benefits','Bexar County Military and Veterans Services Center','Find the county veteran services office and how to reach it.','https://www.bexar.org/3069/Our-Location'],
+['sa','health','Audie L. Murphy Memorial Veterans’ Hospital','Find VA hospital and specialty services in San Antonio.','https://www.va.gov/south-texas-health-care/locations/audie-l-murphy-memorial-veterans-hospital/'],
+['sa','health','VA South Texas Health Care','Find other South Texas VA locations, including nearby outpatient clinics.','https://www.va.gov/south-texas-health-care/about-us/']
+];
+const guidance={
+housing:{title:'I need a safe place or basic necessities',steps:['If you have nowhere safe to sleep or could lose housing soon, start with the VA Homeless Veterans Call Center. Say where you are and whether you need a place tonight.','For food, utilities, or other local help, contact 2-1-1 Texas. Ask which programs have availability today, whether you need an appointment, and what to bring.','Write down the next contact and when they expect to call back. If a program is full or you cannot get there, ask for a second referral and transportation options.'],script:'“I’m a veteran in [city]. I need [safe housing, food, or utility help]. I need it by [time or date]. Who can help today?”'},
+benefits:{title:'I need help with a claim or my paperwork',steps:['Choose your area and contact the county veterans office. Ask if a VA-accredited representative can help with your specific issue.','Ask what documents are needed before the appointment. If you have it, have your DD214 available. For a decision you want to challenge, have the VA decision letter and its date handy. If your DD214 is missing, use the National Archives request page.','Before the call ends, ask what the next step is, who is responsible for it, and whether there is a deadline. Keep your own notes and copies.'],script:'“I need help with [a first claim, a VA decision, or getting my records]. Can I speak with an accredited representative, and what should I bring?”'},
+health:{title:'I need care or someone to talk to',steps:['If you need immediate emergency help, call 911. For routine care, find your nearest VA facility or Vet Center and ask what service fits your need.','If you are new to VA care, use the enrollment resource or ask the clinic what to do before scheduling. For counseling, ask about eligibility, appointments, and remote options.','Ask about transportation before the appointment if a ride is a concern. Record the clinic, time and callback number.'],script:'“I’m looking for [primary care, counseling, or help enrolling]. Where should I start, and can someone help me get an appointment?”'},
+jobs:{title:'I need a job or help preparing for work',steps:['Contact Texas Veterans Commission employment services. Tell them what kind of work you want, what you have done before, and how soon you need work.','Ask for help explaining military experience on a civilian résumé. If there are barriers such as transportation, a record, or a disability, explain what support would help.','If a service-connected disability affects work, check VA Veteran Readiness and Employment and ask about eligibility.'],script:'“I’m looking for work near [city]. I need help with [résumé, training, applications, or job leads]. What is the first appointment I can make?”'},
+school:{title:'I want to go to school or learn a trade',steps:['Find the degree, certificate or apprenticeship you want and ask the school whether its program is approved for VA education benefits.','Use VA education resources to check your GI Bill options. Ask the Texas Veterans Commission or the school’s veterans office whether Hazlewood applies to you.','Before you enroll, ask which tuition or fees are covered, what you would owe, and which deadlines apply.'],script:'“I’m considering [program]. Can your veterans office help me verify what benefits apply and what I would pay?”'},
+legal:{title:'I need legal or reentry guidance',steps:['Find a veteran legal clinic or legal aid program and ask whether it handles your kind of issue. Mention any court date or deadline when you call.','If you are justice-involved or returning home, ask VA Veterans Justice Outreach how to reach the local specialist and access VA services.','Keep notices and case paperwork together. Share documents with the actual service provider once you know how they accept them.'],script:'“I’m a veteran dealing with [issue]. My deadline is [date, if known]. Do you handle this, and if not, who should I call next?”'},
+family:{title:'I’m helping a veteran or surviving family member',steps:['Decide which help is most urgent: caregiving, benefits after a death, money, or healthcare.','Use the VA Caregiver Support Line for caregiving questions or the VA survivor benefits page to check what may apply.','Ask the program which documents it needs and whether a representative can walk you through the application.'],script:'“I’m helping [relationship]. I need guidance about [caregiving or survivor support]. What would be the best first step?”'},
+women:{title:'I need services for women veterans',steps:['Start with the Women Veterans Call Center or the nearest VA facility. Ask to connect with the Women Veterans Program Manager if you need help getting to the right service.','Tell them what care or support you need and ask about appointments, eligibility, and any nearby options.'],script:'“I’m a woman veteran looking for [service]. Who can help me get connected in [city]?”'},
+transport:{title:'I need a ride or help getting to services',steps:['Call the clinic or organization before your appointment and ask whether it has a shuttle, volunteer ride, or partner transportation service.','If transportation is unavailable, ask about phone or video options, another location, or a referral to local transportation.','Confirm pickup location, timing, and any accessibility needs before the day of your appointment.'],script:'“I have an appointment at [location] on [date] and need transportation. What options are available, and who can schedule a ride?”'}
+};
+const main=document.querySelector('#main'),hero=document.querySelector('#hero');
+const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let region='all',topic='all',route='home';
+const navPath=(page,area=region,category='all')=>'#'+page+(area==='all'&&category==='all'?'':('/'+area+(category==='all'?'':'/'+category)));
+const resourceCard=([area,category,name,description,url,phone])=>'<article class="card"><span class="minor">'+e(areas[area])+' · '+e(topics[category])+'</span><h3>'+e(name)+'</h3><p>'+e(description)+'</p><div class="actions">'+(phone?'<a class="button" href="tel:'+phone.replace(/[^0-9]/g,'')+'">Call '+e(phone)+'</a>':'')+'<a class="button" href="'+e(url)+'" target="_blank" rel="noopener noreferrer" aria-label="Visit '+e(name)+'">Visit resource</a></div></article>';
+function cardList(items){return items.length?'<div class="grid">'+items.map(resourceCard).join('')+'</div>':'<p class="empty">No matches. Try another area or a shorter search.</p>'}
+function home(){
+ hero.innerHTML='<section class="hero"><span class="flag-stars" aria-hidden="true">★ ★ ★</span><div class="wrap"><p class="kicker">For Texas veterans and their families</p><h1>Find the help you need.</h1><p>Get a clear first step, find a verified local contact, and know what to ask when you call.</p><div class="actions"><a class="button primary" href="#guide">Help me get started</a><a class="button" href="#resources">Browse all resources</a></div></div></section>';
+ main.innerHTML='<h2>Choose your area</h2><div class="grid">'+Object.entries(areas).filter(([key])=>key!=='all').map(([key,label])=>'<a class="card section-link" href="'+navPath('resources',key)+'">'+e(label)+'</a>').join('')+'</div><h2>What do you need help with?</h2><div class="grid">'+Object.entries(topics).map(([key,label])=>'<a class="card section-link" href="'+navPath('guide','all',key)+'">'+e(label)+'</a>').join('')+'</div>';
+}
+function guide(){
+ const links=Object.entries(topics).map(([key,label])=>'<a class="button'+(key===topic?' active':'')+'" href="'+navPath('guide',region,key)+'">'+e(label)+'</a>').join('');
+ main.innerHTML='<h1>Start Here</h1><p>Choose the problem you’re facing. Each guide gives you the first steps and the people who can help.</p><div class="guide-links">'+links+'</div>';
+ const g=guidance[topic];
+ if(!g)return;
+ main.insertAdjacentHTML('beforeend','<section class="panel guide"><h2>'+e(g.title)+'</h2><ol>'+g.steps.map(step=>'<li>'+e(step)+'</li>').join('')+'</ol><div class="panel next"><h3>What to say when you call</h3><p>'+e(g.script)+'</p></div><p><strong>Before you hang up:</strong> Ask who owns the next step, when to follow up, and who else to call if you cannot get through.</p><a class="button" href="'+navPath('resources',region,topic)+'">Find contacts for this step</a></section>');
+}
+function directory(){
+ main.innerHTML='<h1>Find Resources</h1><p>Choose an area and the kind of help you need. Statewide and national options also appear when you select a region.</p><div class="filters"><label>Area<select id="area">'+Object.entries(areas).map(([key,label])=>'<option value="'+key+'">'+e(label)+'</option>').join('')+'</select></label><label>Type of help<select id="topic"><option value="all">All topics</option>'+Object.entries(topics).map(([key,label])=>'<option value="'+key+'">'+e(label)+'</option>').join('')+'</select></label><label>Search<input id="query" type="search" placeholder="Try DD214, housing, or Dallas"></label></div><p id="count" role="status"></p><div id="results"></div>';
+ main.querySelector('#area').value=region;
+ main.querySelector('#topic').value=topic;
+ function filter(){
+   region=main.querySelector('#area').value;
+   topic=main.querySelector('#topic').value;
+   const query=main.querySelector('#query').value.toLowerCase().trim();
+   const items=resources.filter(item=>(region==='all'||item[0]===region||item[0]==='state')&&(topic==='all'||item[1]===topic)&&[areas[item[0]],topics[item[1]],item[2],item[3]].join(' ').toLowerCase().includes(query));
+   items.sort((a,b)=>Number(b[0]===region)-Number(a[0]===region));
+   main.querySelector('#count').textContent=items.length+' '+(items.length===1?'resource':'resources');
+   main.querySelector('#results').innerHTML=cardList(items);
+   history.replaceState(null,'',navPath('resources',region,topic));
+ }
+ main.querySelector('#area').addEventListener('change',filter);
+ main.querySelector('#topic').addEventListener('change',filter);
+ main.querySelector('#query').addEventListener('input',filter);
+ filter();
+}
+function urgent(){
+ main.innerHTML='<h1>Get Help Now</h1><p class="alert"><strong>Immediate danger or a medical emergency?</strong> <a href="tel:911">Call 911</a>.</p><h2>Housing, food, or basic needs</h2>'+cardList(resources.slice(0,2))+'<h2>What to say first</h2><p>Tell them your city or ZIP code, what help you need, and how soon you need it. Ask which program is available today and what to do if you cannot get there.</p><a class="button" href="#guide/all/housing">See the housing and basic needs guide</a>';
+}
+function render(){
+ if(location.hash==='#main'){main.focus();return}
+ [route,region,topic]=location.hash.slice(1).split('/');
+ if(!['home','guide','resources','urgent'].includes(route))route='home';
+ if(!Object.hasOwn(areas,region))region='all';
+ if(!Object.hasOwn(topics,topic))topic='all';
+ hero.innerHTML='';
+ document.querySelectorAll('nav a').forEach(link=>{if(link.hash==='#'+route)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')});
+ ({home,guide,resources:directory,urgent})[route]();
+ main.focus({preventScroll:true});
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',render);
+render();
+</script>
+</html>
