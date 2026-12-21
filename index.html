@@ -1,5 +1,4 @@
 <!doctype html>
-
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -29,12 +28,11 @@ header{border-bottom:3px solid #ad394a}
 .button.primary{background:#a82f43;border-color:#cc6575;color:white}
 .card{border-top:3px solid #b9c9da}
 .section-link{color:#213e65}
-.section-link
+.section-link:hover{border-top-color:#a82f43;background:#fffdfa}
 .next{background:#fff4dc;border-left-color:#a77522}
 footer{background:#e7edf6;border-top:3px solid #9d3143}
 </style>
 <a class="skip" href="#main">Skip to content</a>
-
 <header><div class="wrap"><a href="#home" class="brand"><span class="star" aria-hidden="true">★</span>Texas Veterans Resource Hub</a><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#guide">Start Here</a><a href="#resources">Resources</a><a href="#benefits">Benefits &amp; Discounts</a><a href="#urgent" class="urgent-link">Get Help Now</a></nav></div></header>
 <div id="hero"></div>
 <main id="main" tabindex="-1"></main>
@@ -176,68 +174,73 @@ function directory(){
 const benefitCategories={all:'All categories',tax:'Property tax',school:'Education',outdoors:'Parks & outdoor passes',vehicles:'IDs & vehicles',housing:'Housing & loans',care:'Care & burial',work:'Jobs & business',parks:'Theme parks',dining:'Dining discounts',birthday:'Birthday rewards',seasonal:'Veterans Day offers',retail:'Shopping'};
 const benefitRegions={all:'All locations',texas:'Texas',nation:'Nationwide',travel:'Travel & other states'};
 const benefits=[
-['texas','tax','Disabled veteran property tax exemptions','Texas Comptroller','Partial exemptions can reduce taxable value by $5,000, $7,500, $10,000, or $12,000 depending on disability rating and qualifying circumstances. Ask your county appraisal district which exemption applies and how to file.','https://comptroller.texas.gov/taxes/property-tax/docs/96-1425.pdf'],
-['texas','tax','Full residence homestead exemption','Texas Comptroller','May apply when VA awards 100% disability compensation due to a 100% rating or individual unemployability. The Texas homestead and surviving-spouse rules are explained on the official page.','https://comptroller.texas.gov/taxes/property-tax/exemptions/disabledvet-100-faq.php'],
-['texas','school','Hazlewood Act','Texas Military Department','Up to 150 credit hours of tuition exemption and most fees at Texas public institutions for eligible veterans and some spouses or dependents. Ask the school certifying office about eligibility, documents, and the Legacy option.','https://tmd.texas.gov/hazlewood-act'],
-['texas','school','State Tuition Assistance','Texas Military Department','Check current eligibility, application periods, and payment rules for eligible Texas Military Department members.','https://tmd.texas.gov/state-tuition-assistance-program'],
-['texas','outdoors','Texas Parklands Passports','Texas Parks & Wildlife','Free entrance options include the Veterans, Disabled Veterans, Active Duty, and Gold Star passports. Proof, guest coverage, and eligibility vary by pass. Check the rules before visiting.','https://tpwd.texas.gov/state-parks/park-information/passes'],
-['texas','outdoors','Disabled Veteran Super Combo','Texas Parks & Wildlife','Eligible resident and nonresident disabled veterans can apply for this hunting and fishing package. Check the 50% disability or loss-of-use criteria, annual documentation, and separate stamp requirements.','https://tpwd.texas.gov/regulations/outdoor-annual/licenses/combination-hunting-fishing/disabled-veteran-super-combo-hunting-and-all-water-fishing-package/'],
-['texas','vehicles','Driver license fee exemption','Texas DPS','Texas lists a fee exemption for eligible disabled veterans with a 60% or higher service-connected rating. Check the required proof and whether the credential you need qualifies.','https://www.dps.texas.gov/section/driver-license/driver-license-fees'],
-['texas','vehicles','Disabled veteran plates and parking','TxDMV','Check eligibility for plates, the International Symbol of Access, and placards. Verify which credential you need to use accessible parking.','https://www.txdmv.gov/motorists/disabled-parking-placards-plates?tab=eligibility'],
-['texas','housing','Veterans Housing Assistance Program','Texas General Land Office','Check current loan rates, eligibility, participating lenders, and available disability-related rate reductions.','https://www.glo.texas.gov/veterans/home-loans'],
-['texas','housing','Veterans land loans','Texas General Land Office','Review terms for eligible buyers purchasing qualifying land, including loan limits, lot size, and down payment rules.','https://www.glo.texas.gov/veterans/land-sale/land-loans'],
-['texas','housing','Veterans home improvement loans','Texas General Land Office','Review eligibility, project requirements, current lending limits and terms for home improvements.','https://www.glo.texas.gov/home-improvement-loans'],
-['texas','care','Texas State Veterans Homes','Texas Veterans Land Board','Skilled nursing care may be available to eligible veterans, spouses, and Gold Star parents. Ask about admissions, availability, and the cost for your situation.','https://www.glo.texas.gov/veterans'],
-['texas','care','Texas State Veterans Cemeteries','Texas General Land Office','Find a state veterans cemetery and ask about eligibility, pre-registration, and what interment services are covered.','https://www.glo.texas.gov/veterans/veterans-cemeteries/cemetery-locations'],
-['texas','care','Peer and community support','TexVet','Find Texas veterans’ mental health, peer support, and community resources by location.','https://texvet.org/'],
-['texas','work','Texas Veterans Commission employment services','TexVet','Find veterans’ employment assistance and ask about help with résumés, job searches, and training.','https://texvet.org/resources/texas-veterans-commission-tvc-employment-services'],
-['texas','work','State hiring and veteran benefits guidance','Texas Veterans Commission','Ask about veteran employment preference and application requirements. State employees can ask their retirement system about military service credit.','https://tvc.texas.gov/'],
-['texas','work','New veteran-owned business exemptions','Texas Comptroller','Check entity formation dates, ownership rules, the veteran verification process, and franchise-tax exemption requirements before filing.','https://comptroller.texas.gov/taxes/franchise/veteran-business.php'],
-['texas','parks','SeaWorld San Antonio','Veteran ticket offers','Review current veteran and retired service member ticket promotions and verification requirements.','https://seaworld.com/san-antonio/tickets/military-discount/veterans/'],
-['texas','parks','Six Flags Fiesta Texas','San Antonio','Check the park’s admission offer for eligible active and retired military and how to verify status.','https://www.sixflags.com/fiestatexas/military-discounts'],
-['texas','parks','Six Flags Over Texas','Arlington / DFW','Check the park’s admission offer for eligible active and retired military and any ticket restrictions.','https://www.sixflags.com/overtexas/military-discounts'],
-['nation','outdoors','Military Lifetime Pass','National Park Service','Eligible U.S. veterans and Gold Star families can get a free lifetime pass for covered federal recreation sites. Check required identification and what fees it covers.','https://www.nps.gov/planyourvisit/veterans-and-gold-star-families-free-access.htm'],
-['nation','dining','Outback Military Mates','Ongoing offer','Outback lists 10% off for veterans and service members with qualifying ID. Check participating locations and exclusions.','https://www.outback.com/offers/military-mates'],
-['nation','birthday','Red Robin Royalty','General birthday reward','Veterans can sign up like any other customer. Check the birthday reward qualifications and redemption terms before your birthday.','https://www.redrobin.com/rewards'],
-['nation','birthday','Starbucks Rewards','General birthday reward','Veterans can enroll like any other customer. Birthday rewards depend on your membership level and the current account activity rules.','https://www.starbucks.com/terms/rewards'],
-['nation','seasonal','Applebee’s Veterans Day','Seasonal offer','The 2026 event has passed. Check the restaurant’s official page for the next announced dates, eligible meals, and participating locations.','https://www.applebees.com/en/veterans-day-free-meals'],
-['nation','seasonal','IHOP Veterans Day','Seasonal offer','The 2026 event has passed. Check the official page closer to the next Veterans Day for confirmation and details.','https://www.ihop.com/en/veterans-day'],
-['nation','retail','Home Depot military discount','Military verification required','Check veteran eligibility, verification, annual limits, and product exclusions before checking out.','https://www.homedepot.com/c/military'],
-['travel','parks','Walt Disney World military tickets','Florida · 2027 ticket offer','Check the offer’s military eligibility and ticket dates. Eligible service categories are defined on the official offer page.','https://disneyworld.disney.go.com/special-offers/military-tickets-2027/'],
+ ['texas','tax','Disabled veteran property tax exemptions','Texas Comptroller','Partial exemptions can reduce taxable value by $5,000, $7,500, $10,000, or $12,000 depending on disability rating and qualifying circumstances. Ask your county appraisal district which exemption applies and how to file.','https://comptroller.texas.gov/taxes/property-tax/docs/96-1425.pdf'],
+ ['texas','tax','Full residence homestead exemption','Texas Comptroller','May apply when VA awards 100% disability compensation due to a 100% rating or individual unemployability. The Texas homestead and surviving-spouse rules are explained on the official page.','https://comptroller.texas.gov/taxes/property-tax/exemptions/disabledvet-100-faq.php'],
+ ['texas','school','Hazlewood Act','Texas Military Department','Up to 150 credit hours of tuition exemption and most fees at Texas public institutions for eligible veterans and some spouses or dependents. Ask the school certifying office about eligibility, documents, and the Legacy option.','https://tmd.texas.gov/hazlewood-act'],
+ ['texas','school','State Tuition Assistance','Texas Military Department','Check current eligibility, application periods, and payment rules for eligible Texas Military Department members.','https://tmd.texas.gov/state-tuition-assistance-program'],
+ ['texas','outdoors','Texas Parklands Passports','Texas Parks & Wildlife','Free entrance options include the Veterans, Disabled Veterans, Active Duty, and Gold Star passports. Proof, guest coverage, and eligibility vary by pass. Check the rules before visiting.','https://tpwd.texas.gov/state-parks/park-information/passes'],
+ ['texas','outdoors','Disabled Veteran Super Combo','Texas Parks & Wildlife','Eligible resident and nonresident disabled veterans can apply for this hunting and fishing package. Check the 50% disability or loss-of-use criteria, annual documentation, and separate stamp requirements.','https://tpwd.texas.gov/regulations/outdoor-annual/licenses/combination-hunting-fishing/disabled-veteran-super-combo-hunting-and-all-water-fishing-package/'],
+ ['texas','vehicles','Driver license fee exemption','Texas DPS','Texas lists a fee exemption for eligible disabled veterans with a 60% or higher service-connected rating. Check the required proof and whether the credential you need qualifies.','https://www.dps.texas.gov/section/driver-license/driver-license-fees'],
+ ['texas','vehicles','Disabled veteran plates and parking','TxDMV','Check eligibility for plates, the International Symbol of Access, and placards. Verify which credential you need to use accessible parking.','https://www.txdmv.gov/motorists/disabled-parking-placards-plates?tab=eligibility'],
+ ['texas','housing','Veterans Housing Assistance Program','Texas General Land Office','Check current loan rates, eligibility, participating lenders, and available disability-related rate reductions.','https://www.glo.texas.gov/veterans/home-loans'],
+ ['texas','housing','Veterans land loans','Texas General Land Office','Review terms for eligible buyers purchasing qualifying land, including loan limits, lot size, and down payment rules.','https://www.glo.texas.gov/veterans/land-sale/land-loans'],
+ ['texas','housing','Veterans home improvement loans','Texas General Land Office','Review eligibility, project requirements, current lending limits and terms for home improvements.','https://www.glo.texas.gov/home-improvement-loans'],
+ ['texas','care','Texas State Veterans Homes','Texas Veterans Land Board','Skilled nursing care may be available to eligible veterans, spouses, and Gold Star parents. Ask about admissions, availability, and the cost for your situation.','https://www.glo.texas.gov/veterans'],
+ ['texas','care','Texas State Veterans Cemeteries','Texas General Land Office','Find a state veterans cemetery and ask about eligibility, pre-registration, and what interment services are covered.','https://www.glo.texas.gov/veterans/veterans-cemeteries/cemetery-locations'],
+ ['texas','care','Peer and community support','TexVet','Find Texas veterans’ mental health, peer support, and community resources by location.','https://texvet.org/'],
+ ['texas','work','Texas Veterans Commission employment services','TexVet','Find veterans’ employment assistance and ask about help with résumés, job searches, and training.','https://texvet.org/resources/texas-veterans-commission-tvc-employment-services'],
+ ['texas','work','State hiring and veteran benefits guidance','Texas Veterans Commission','Ask about veteran employment preference and application requirements. State employees can ask their retirement system about military service credit.','https://tvc.texas.gov/'],
+ ['texas','work','New veteran-owned business exemptions','Texas Comptroller','Check entity formation dates, ownership rules, the veteran verification process, and franchise-tax exemption requirements before filing.','https://comptroller.texas.gov/taxes/franchise/veteran-business.php'],
+ ['texas','parks','SeaWorld San Antonio','Veteran ticket offers','Review current veteran and retired service member ticket promotions and verification requirements.','https://seaworld.com/san-antonio/tickets/military-discount/veterans/'],
+ ['texas','parks','Six Flags Fiesta Texas','San Antonio','Check the park’s admission offer for eligible active and retired military and how to verify status.','https://www.sixflags.com/fiestatexas/military-discounts'],
+ ['texas','parks','Six Flags Over Texas','Arlington / DFW','Check the park’s admission offer for eligible active and retired military and any ticket restrictions.','https://www.sixflags.com/overtexas/military-discounts'],
+ ['nation','outdoors','Military Lifetime Pass','National Park Service','Eligible U.S. veterans and Gold Star families can get a free lifetime pass for covered federal recreation sites. Check required identification and what fees it covers.','https://www.nps.gov/planyourvisit/veterans-and-gold-star-families-free-access.htm'],
+ ['nation','dining','Outback Military Mates','Ongoing offer','Outback lists 10% off for veterans and service members with qualifying ID. Check participating locations and exclusions.','https://www.outback.com/offers/military-mates'],
+ ['nation','birthday','Red Robin Royalty','General birthday reward','Veterans can sign up like any other customer. Check the birthday reward qualifications and redemption terms before your birthday.','https://www.redrobin.com/rewards'],
+ ['nation','birthday','Starbucks Rewards','General birthday reward','Veterans can enroll like any other customer. Birthday rewards depend on your membership level and the current account activity rules.','https://www.starbucks.com/terms/rewards'],
+ ['nation','seasonal','Applebee’s Veterans Day','Seasonal offer','The 2026 event has passed. Check the restaurant’s official page for the next announced dates, eligible meals, and participating locations.','https://www.applebees.com/en/veterans-day-free-meals'],
+ ['nation','seasonal','IHOP Veterans Day','Seasonal offer','The 2026 event has passed. Check the official page closer to the next Veterans Day for confirmation and details.','https://www.ihop.com/en/veterans-day'],
+ ['nation','retail','Home Depot military discount','Military verification required','Check veteran eligibility, verification, annual limits, and product exclusions before checking out.','https://www.homedepot.com/c/military'],
+ ['travel','parks','Walt Disney World military tickets','Florida · 2027 ticket offer','Check the offer’s military eligibility and ticket dates. Eligible service categories are defined on the official offer page.','https://disneyworld.disney.go.com/special-offers/military-tickets-2027/'],
 ];
 function benefitDirectory(){
-main.innerHTML='<h1>Benefits & Discounts</h1><p>Find Texas benefits, theme park tickets, restaurant discounts, shopping offers, and birthday rewards.</p><div class="panel"><strong>Outside Texas?</strong> Browse nationwide and travel offers below. To check your own state’s benefits, <a href="https://news.va.gov/107324/state-agencies-deliver-benefits-veterans/" target="_blank" rel="noopener noreferrer">find your state veterans agency through the VA</a>.</div><div class="filters"><label>Where<select id="benefitRegion"></select></label><label>Category<select id="benefitCategory"></select></label><label>Search<input type="search" id="benefitQuery" placeholder="Try birthday, property tax, or SeaWorld"></label></div><p id="benefitCount" role="status"></p><div id="benefitCards"></div><div class="panel"><h2>Before you apply or go</h2><p>Check the official terms for eligibility, military ID or service records, any VA rating proof, participating locations, and current dates. Birthday entries are general rewards programs. Veterans Day entries are seasonal.</p><p><a href="https://tvc.texas.gov/" target="_blank" rel="noopener noreferrer">Get help from the Texas Veterans Commission</a></p></div>';
-const region=main.querySelector('#benefitRegion'), category=main.querySelector('#benefitCategory'), query=main.querySelector('#benefitQuery');
-region.innerHTML=Object.entries(benefitRegions).map(([id,label])=>'<option value="'+id+'">'+e(label)+'</option>').join('');
-category.innerHTML=Object.entries(benefitCategories).map(([id,label])=>'<option value="'+id+'">'+e(label)+'</option>').join('');
-function showBenefits(){
-const words=query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-const matches=benefits.filter(row=>(region.value==='all'||row[0]===region.value)&&(category.value==='all'||row[1]===category.value)&&words.every(word=>[benefitRegions[row[0]],benefitCategories[row[1]],...row.slice(2,5)].join(' ').toLowerCase().includes(word)));
-main.querySelector('#benefitCount').textContent=matches.length+' '+(matches.length===1?'listing':'listings');
-main.querySelector('#benefitCards').innerHTML=matches.length?'<div class="grid">'+matches.map(([loc,type,title,qualifier,description,url])=>'<article class="card"><span class="minor">'+e(benefitRegions[loc])+' · '+e(benefitCategories[type])+'</span><h3>'+e(title)+'</h3><p class="minor">'+e(qualifier)+'</p><p>'+e(description)+'</p><div class="actions"><a class="button" href="'+e(url)+'" target="_blank" rel="noopener noreferrer">Check official details</a></div></article>').join('')+'</div>':'<p class="empty">No matches. Try another location, category, or search term.</p>';
-}
-region.value='all';category.value='all';
-region.addEventListener('change',showBenefits);category.addEventListener('change',showBenefits);query.addEventListener('input',showBenefits);
-showBenefits();
+ main.innerHTML='<h1>Benefits &amp; Discounts</h1><p>Find Texas benefits, theme park tickets, restaurant discounts, shopping offers, and birthday rewards.</p><div class="panel"><strong>Outside Texas?</strong> Browse nationwide and travel offers below. To check your own state’s benefits, <a href="https://news.va.gov/107324/state-agencies-deliver-benefits-veterans/" target="_blank" rel="noopener noreferrer">find your state veterans agency through the VA</a>.</div><div class="filters"><label>Where<select id="benefitRegion"></select></label><label>Category<select id="benefitCategory"></select></label><label>Search<input type="search" id="benefitQuery" placeholder="Try birthday, property tax, or SeaWorld"></label></div><p id="benefitCount" role="status"></p><div id="benefitCards"></div><div class="panel"><h2>Before you apply or go</h2><p>Check the official terms for eligibility, military ID or service records, any VA rating proof, participating locations, and current dates. Birthday entries are general rewards programs. Veterans Day entries are seasonal.</p><p><a href="https://tvc.texas.gov/" target="_blank" rel="noopener noreferrer">Get help from the Texas Veterans Commission</a></p></div>';
+ const region=main.querySelector('#benefitRegion'), category=main.querySelector('#benefitCategory'), query=main.querySelector('#benefitQuery');
+ region.innerHTML=Object.entries(benefitRegions).map(([id,label])=>'<option value="'+id+'">'+e(label)+'</option>').join('');
+ category.innerHTML=Object.entries(benefitCategories).map(([id,label])=>'<option value="'+id+'">'+e(label)+'</option>').join('');
+ function showBenefits(){
+  const words=query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const matches=benefits.filter(row=>(region.value==='all'||row[0]===region.value)&&(category.value==='all'||row[1]===category.value)&&words.every(word=>[benefitRegions[row[0]],benefitCategories[row[1]],...row.slice(2,5)].join(' ').toLowerCase().includes(word)));
+  main.querySelector('#benefitCount').textContent=matches.length+' '+(matches.length===1?'listing':'listings');
+  main.querySelector('#benefitCards').innerHTML=matches.length?'<div class="grid">'+matches.map(([loc,type,title,qualifier,description,url])=>'<article class="card"><span class="minor">'+e(benefitRegions[loc])+' · '+e(benefitCategories[type])+'</span><h3>'+e(title)+'</h3><p class="minor">'+e(qualifier)+'</p><p>'+e(description)+'</p><div class="actions"><a class="button" href="'+e(url)+'" target="_blank" rel="noopener noreferrer">Check official details</a></div></article>').join('')+'</div>':'<p class="empty">No matches. Try another location, category, or search term.</p>';
+ }
+ region.value='all';category.value='all';
+ region.addEventListener('change',showBenefits);category.addEventListener('change',showBenefits);query.addEventListener('input',showBenefits);
+ showBenefits();
 }
 
 function urgent(){
-main.innerHTML='<h1>Get Help Now</h1><p class="alert"><strong>Immediate danger or a medical emergency?</strong> <a href="tel:911">Call 911</a>.</p><h2>Housing, food, or basic needs</h2>'+cardList(resources.slice(0,2))+'<h2>What to say first</h2><p>Tell them your city or ZIP code, what help you need, and how soon you need it. Ask which program is available today and what to do if you cannot get there.</p><a class="button" href="#guide/all/housing">See the housing and basic needs guide</a>';
+ main.innerHTML='<h1>Get Help Now</h1><p class="alert"><strong>Immediate danger or a medical emergency?</strong> <a href="tel:911">Call 911</a>.</p><h2>Housing, food, or basic needs</h2>'+cardList(resources.slice(0,2))+'<h2>What to say first</h2><p>Tell them your city or ZIP code, what help you need, and how soon you need it. Ask which program is available today and what to do if you cannot get there.</p><a class="button" href="#guide/all/housing">See the housing and basic needs guide</a>';
 }
 function render(){
-if(location.hash==='#main'){main.focus();return}
-[route,region,topic]=location.hash.slice(1).split('/');
-if(!['home','guide','resources','benefits','urgent'].includes(route))route='home';
-if(!Object.hasOwn(areas,region))region='all';
-if(!Object.hasOwn(topics,topic))topic='all';
-hero.innerHTML='';
-document.querySelectorAll('nav a').forEach(link=>{if(link.hash==='#'+route)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')});
-({home,guide,resources:directory,benefits:benefitDirectory,urgent})route;
-main.focus({preventScroll:true});
-window.scrollTo(0,0);
+ if(location.hash==='#main'){main.focus();return}
+ [route,region,topic]=location.hash.slice(1).split('/');
+ if(!['home','guide','resources','benefits','urgent'].includes(route))route='home';
+ if(!Object.hasOwn(areas,region))region='all';
+ if(!Object.hasOwn(topics,topic))topic='all';
+ hero.innerHTML='';
+ document.querySelectorAll('nav a').forEach(link=>{if(link.hash==='#'+route)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')});
+ switch(route){
+   case 'guide': guide(); break;
+   case 'resources': directory(); break;
+   case 'benefits': benefitDirectory(); break;
+   case 'urgent': urgent(); break;
+   default: home();
+ }
+ main.focus({preventScroll:true});
+ window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',render);
 render();
 </script>
-
 </html>
